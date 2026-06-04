@@ -12,5 +12,11 @@ namespace pry_Practica_Calculadora
         public double numero2 { get; set; }
 
          public double sumar() { return numero1 + numero2; }
+
+        public double restar() { return numero1 - numero2; }
+
+        public double multiplicar() { return numero1 * numero2; }
+
+        public double dividir() { return numero1 / numero2; }
     }
 }
